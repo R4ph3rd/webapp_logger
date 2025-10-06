@@ -1,0 +1,18 @@
+{
+    "compilerOptions": {
+        "lib": [
+            "DOM",
+            "ES2022"
+        ],
+        "target": "ES2022",
+        "module": "ESNext",
+        "moduleResolution": "node",
+        "esModuleInterop": true,
+        "strict": true,
+        "rootDir": ".",
+        "outDir": "../experiment-platform/public/softwares/univer/logger"
+    },
+    "include": [
+        "./*.ts"
+    ]
+}
